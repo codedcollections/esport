@@ -3,6 +3,10 @@ const changeNameBtn = document.querySelector("#change-name");
 const addPlayerBtn = document.querySelector("#add-player");
 const aList = document.querySelector(".team-a-list");
 const bList = document.querySelector(".team-b-list");
+const teamAh2 = document.querySelector(".team-a-h2");
+const teamBh2 = document.querySelector(".team-b-h2");
+const teamLabelA = document.querySelector("#labelForA");
+const teamLabelB = document.querySelector("#labelForB");
 
 async function getUsers() {
   let userData = await fetch("https://randomuser.me/api/?inc=login");
@@ -36,3 +40,19 @@ addPlayerBtn.addEventListener("click", () => {
   const checkedBtn = document.querySelector("input[name=teams]:checked");
   addPlayer(checkedBtn.id);
 });
+
+changeNameBtn.addEventListener("click", () => {
+  const checkedBtn = document.querySelector("input[name=teams]:checked");
+  changeName(checkedBtn.id);
+});
+
+function changeName(team) {
+  const name = inputTeamName.value;
+  if (team === "teamA") {
+    teamAh2.innerText = name;
+    teamLabelA.innerText = name;
+  } else {
+    teamBh2.innerText = name;
+    teamLabelB.innerText = name;
+  }
+}
