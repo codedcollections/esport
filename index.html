@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <div>
+            <label for='teamA'>Team A</label>
+            <input name='teams' id='teamA'  type="radio" checked/>
+            
+            <label for='teamB'>Team B</label>
+            <input name='teams' id='teamB' type="radio" />
+        </div>
+
+        <div>
+            <input type="text" id="text-input">
+        </div>
+        <button id="change-name">Change team name</button>
+    </div>
+    <div class="teams-container">
+        <div class="team-a">
+            <h2 class = "team-a-h2" >Team A</h2>
+            <ul class="team-a-list">
+            </ul>
+        </div>
+        <div class="team-b">
+            <h2 class="team-b-h2">Team B</h2>
+            <ul class="team-b-list">
+            </ul>
+        </div>
+        <button id="add-player">Add player</button>
+    </div>
+ 
+</body>
+</html>
